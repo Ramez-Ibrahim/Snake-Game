@@ -15,17 +15,14 @@ This is a simple implementation of the classic Snake game using Python's Tkinter
 ## Installation
 
 1. Make sure you have Python installed on your system. You can download it from [python.org](https://www.python.org/).
-2. Tkinter should be included with Python, but if it's not, you can install it using the following command:
-   ```bash
-   pip install tk
-   ```
-3. Download or clone this repository.
+2. Run `python -m tkinter` to check that Tk opens a demo window. If it is unavailable, install a Python distribution that includes Tk (such as the python.org installer on Windows or macOS), or install the matching Tkinter package from your Linux distribution (for example, `python3-tk` on Debian or Ubuntu).
+3. Clone this repository and enter the `Snake-Game` directory.
 
 ## Running the Game
 
 Navigate to the directory where the game script is located and run the following command:
 ```bash
-python Snake.py
+python snake.py
 ```
 
 ## Code Overview
